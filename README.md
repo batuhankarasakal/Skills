@@ -4,7 +4,7 @@ My agent skills for design and building software.
 
 ## Skills
 
-No skills published yet. This repository is ready for the first one.
+- [ui-casing](skills/ui-casing/SKILL.md): keeps the letter case of UI text consistent. Finds the casing rule for each role (buttons, titles, tabs, labels…), writes it into the repo so every future change follows it, and fixes the strings that break it. [Demo](https://itsbatu.com/skills/ui-casing/)
 
 ## Add a skill
 
@@ -31,8 +31,6 @@ Read [AGENTS.md](AGENTS.md) for authoring conventions. Templates live outside `s
 
 ## Install
 
-Once the first skill is published:
-
 ```bash
 npx skills add batuhankarasakal/Skills
 ```
@@ -40,14 +38,12 @@ npx skills add batuhankarasakal/Skills
 To install a particular skill:
 
 ```bash
-npx skills add batuhankarasakal/Skills --skill your-skill-name
+npx skills add batuhankarasakal/Skills --skill ui-casing
 ```
 
 For Codex, invoke an installed skill with `$your-skill-name`. For Claude Code, use `/your-skill-name`.
 
 ### Claude Code plugin
-
-The plugin manifest is prepared. Once skills are published:
 
 ```text
 /plugin marketplace add batuhankarasakal/Skills
