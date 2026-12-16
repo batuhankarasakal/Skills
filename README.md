@@ -6,6 +6,7 @@ My agent skills for design and building software.
 
 - [ui-casing](skills/ui-casing/SKILL.md): keeps the letter case of UI text consistent. Finds the casing rule for each role (buttons, titles, tabs, labels…), writes it into the repo so every future change follows it, and fixes the strings that break it. [Demo](https://itsbatu.com/skills/ui-casing/)
 - [line-illustrations](skills/line-illustrations/SKILL.md): draws Linear-style isometric line art, one recognizable object per item. The agent writes each drawing as a few parts with thickness and height; a zero-dependency renderer turns them into clean SVG for light and dark that draws itself like a technical drawing. [Demo](https://itsbatu.com/skills/line-illustrations/)
+- [text-motion](skills/text-motion/SKILL.md): makes text that changes feel crafted. Only the digits that change roll, with tabular figures so the width never jitters; hero words slide out of their slots; streamed AI replies fade in word by word without jumping back; IDs decode. A zero-dependency runtime (roll, swap, stream, scramble) plus a checker that finds the classic janks in a codebase. [Demo](https://itsbatu.com/skills/text-motion/)
 
 ## Add a skill
 
